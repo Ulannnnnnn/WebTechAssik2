@@ -1,0 +1,126 @@
+/* Color variables */
+:root {
+  --bg: #0f1220;
+  --card: rgba(255,255,255,.06);
+  --stroke: rgba(255,255,255,.12);
+  --text: rgba(255,255,255,.92);
+  --muted: rgba(255,255,255,.65);
+
+  --under: #6aa6ff;
+  --normal: #3ddc97;
+  --over: #ffd166;
+  --obese: #ff5c7a;
+}
+
+/* Global reset */
+* {
+  box-sizing: border-box;
+}
+
+/* Page background */
+body {
+  margin: 0;
+  font-family: system-ui, Arial, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  min-height: 100vh;
+}
+
+/* Centering wrapper */
+.wrap {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+/* Card container */
+.card {
+  width: min(520px, 100%);
+  background: var(--card);
+  border: 1px solid var(--stroke);
+  border-radius: 16px;
+  padding: 20px;
+}
+
+/* Header styles */
+.head h1 {
+  margin: 0 0 8px;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+/* Form layout */
+.form {
+  margin-top: 16px;
+  display: grid;
+  gap: 14px;
+}
+
+/* Input field */
+.field {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.field input {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid var(--stroke);
+  background: rgba(0,0,0,.2);
+  color: var(--text);
+}
+
+/* Button */
+.btn {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  background: linear-gradient(90deg, var(--normal), var(--over));
+  color: #000;
+}
+
+/* Validation message */
+.msg {
+  font-size: 13px;
+  color: var(--obese);
+}
+
+/* Footer legend */
+.legend {
+  margin-top: 16px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* Color dots */
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 6px;
+}
+
+.dot.under { background: var(--under); }
+.dot.normal { background: var(--normal); }
+.dot.over { background: var(--over); }
+.dot.obese { background: var(--obese); }
+
+/* Result block */
+.result {
+  margin: 16px 0;
+  padding: 14px;
+  border-radius: 12px;
+}
+
+.result--under { border: 2px solid var(--under); }
+.result--normal { border: 2px solid var(--normal); }
+.result--over { border: 2px solid var(--over); }
+.result--obese { border: 2px solid var(--obese); }
